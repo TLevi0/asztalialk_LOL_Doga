@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Dolgozat_LolCLI_V3_TátraiLevente/1.0.0": {
+        "runtime": {
+          "Dolgozat_LolCLI_V3_TátraiLevente.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Dolgozat_LolCLI_V3_TátraiLevente/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
